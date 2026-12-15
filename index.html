@@ -1,4 +1,4 @@
-
+```html
 <!doctype html>
 <html lang="en">
 <head>
@@ -77,6 +77,16 @@ nav a:hover,.project a:hover { text-decoration: underline; }
   min-height: 280px;
 }
 .project .num { font-size: 12px; letter-spacing: .14em; color: var(--blue); font-weight: 800; }
+.project .event {
+  display: block;
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .09em;
+  line-height: 1.5;
+  text-transform: uppercase;
+  margin-top: 12px;
+}
 .project h3 { font-size: 24px; line-height: 1.24; letter-spacing: -.035em; margin: 23px 0 14px; }
 .project p { font-size: 14px; color: var(--muted); margin: 0 0 24px; flex: 1; }
 .project a { font-size: 14px; font-weight: 700; text-underline-offset: 4px; }
@@ -143,19 +153,20 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
 
     <div class="section-title">
       <h2 id="projects-title">Selected Projects</h2>
-      <span>10 Projects · 3 Areas</span>
+      <span>11 Projects · 3 Areas</span>
     </div>
 
-    <!-- 01 / GENERATIVE AI & AGENTIC AI SYSTEMS -->
+    <!-- 01 / FINANCIAL SYSTEMS & AGENTIC AI -->
 
     <div class="project-category">
-      <h3>01 / GENERATIVE AI &amp; AGENTIC AI SYSTEMS</h3>
+      <h3>01 / FINANCIAL SYSTEMS &amp; AGENTIC AI</h3>
     </div>
 
     <div class="projects">
 
       <article class="project">
         <span class="num">PROJECT 01 / AGENTIC AI</span>
+        <span class="event">NVIDIA Global Hackathon 2026</span>
         <h3>Agentic Financial Intelligence</h3>
         <p>Multi-agent AI system integrating quantitative equity analysis, risk and performance metrics, and qualitative interpretation of corporate disclosures to deliver comprehensive, comparative and evidence-based financial intelligence.</p>
         <div class="project-links">
@@ -166,7 +177,18 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
       </article>
 
       <article class="project">
-        <span class="num">PROJECT 02 / AGENTIC AI</span>
+        <span class="num">PROJECT 02 / SYSTEMIC RISK DETECTION</span>
+        <span class="event">QNX Global Hackathon 2026 – The Power to Shape the World</span>
+        <h3>QNX Systemic Risk Detection</h3>
+        <p>Integrated system combining US Active ETF Consensus Analysis and Intraday Market Risk Monitoring to detect exposure concentrations, portfolio-positioning changes and market conditions that may contribute to systemic risk. Developed through Python-based mathematical research and validation, with operational components implemented in C++ for QNX SDP 8.0, including portfolio-weight rebalancing as part of the risk-mitigation process.</p>
+        <div class="project-links">
+          <a href="https://github.com/Valeria-Raele/QNX_Systemic_Risk_Detection" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+          <a href="https://github.com/Valeria-Raele/QNX_Systemic_Risk_Detection/blob/main/01_Scientific_Research/Notebook/QNX_Systemic_Risk_Detection.ipynb" target="_blank" rel="noopener noreferrer">Scientific Notebook ↗</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <span class="num">PROJECT 03 / AGENTIC AI</span>
         <h3>Financial Plan Intelligence</h3>
         <p>Agentic AI system integrating personal budgeting, savings management and investment portfolio planning with financial stress testing and risk projections to assess future financial resilience, liquidity needs and long-term sustainability.</p>
         <div class="project-links">
@@ -176,7 +198,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
       </article>
 
       <article class="project">
-        <span class="num">PROJECT 03 / REINFORCEMENT LEARNING</span>
+        <span class="num">PROJECT 04 / REINFORCEMENT LEARNING</span>
         <h3>AI-Powered Hedging</h3>
         <p>Training AI agents on synthetic financial markets to replicate derivatives and optimize dynamic investment portfolios through deep reinforcement learning.</p>
         <div class="project-links">
@@ -196,7 +218,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
     <div class="projects">
 
       <article class="project">
-        <span class="num">PROJECT 04 / MACHINE LEARNING</span>
+        <span class="num">PROJECT 05 / MACHINE LEARNING</span>
         <h3>Creditworthiness Prediction &amp; Explainable AI</h3>
         <p>Forecasting creditworthiness and customer characteristics for a banking debit card case, using SHAP explainability to optimize input data against defined KPIs.</p>
         <div class="project-links">
@@ -206,7 +228,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
       </article>
 
       <article class="project">
-        <span class="num">PROJECT 05 / MACHINE LEARNING</span>
+        <span class="num">PROJECT 06 / MACHINE LEARNING</span>
         <h3>Bitcoin Treasury &amp; Equity Performance</h3>
         <p>Analyzing the impact of corporate Bitcoin reserves on stock performance through price correlations and statistical arbitrage techniques.</p>
         <div class="project-links">
@@ -216,7 +238,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
       </article>
 
       <article class="project">
-        <span class="num">PROJECT 06 / MACHINE LEARNING</span>
+        <span class="num">PROJECT 07 / MACHINE LEARNING</span>
         <h3>Energy Price Forecasting &amp; Monte Carlo</h3>
         <p>Forecasting energy prices from production and consumption data, incorporating variability estimates through Monte Carlo simulations.</p>
         <div class="project-links">
@@ -226,7 +248,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
       </article>
 
       <article class="project">
-        <span class="num">PROJECT 07 / MACHINE LEARNING</span>
+        <span class="num">PROJECT 08 / MACHINE LEARNING</span>
         <h3>Customer Segmentation &amp; Churn Risk</h3>
         <p>Marketing customer analysis and propensity modeling using K-Means clustering to identify churn risk, critical offer variables and customer segments.</p>
         <div class="project-links">
@@ -236,7 +258,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
       </article>
 
       <article class="project">
-        <span class="num">PROJECT 08 / MACHINE LEARNING</span>
+        <span class="num">PROJECT 09 / MACHINE LEARNING</span>
         <h3>Bitcoin Price Forecasting with ARIMA</h3>
         <p>Forecasting Bitcoin prices through an autoregressive integrated moving average model applied to historical price time series.</p>
         <div class="project-links">
@@ -256,42 +278,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wr
     <div class="projects">
 
       <article class="project">
-        <span class="num">PROJECT 09 / PYSPARK &amp; SPARK SQL</span>
+        <span class="num">PROJECT 10 / PYSPARK &amp; SPARK SQL</span>
         <h3>Databricks - Bitcoin Market Analysis &amp; Social Sentiment</h3>
         <p>Analyzing Bitcoin prices through K-Means clustering and sentiment analysis of X posts, examining the 2017 rally and subsequent market fluctuations.</p>
         <div class="project-links">
-          <a href="https://databricks-prod-cloudfront.cloud.databricks.com/public/4027ec902e239c93eaaa8714f173bcfc/2416518391083269/2037864451428014/7774689385103157/latest.html" target="_blank" rel="noopener noreferrer">View Project ↗</a>
-        </div>
-      </article>
-
-      <article class="project">
-        <span class="num">PROJECT 10 / AWS CLOUD</span>
-        <h3>AWS - Search Sentiment &amp; Cryptocurrency Volatility</h3>
-        <p>Analyzing correlations between Google search sentiment and Bitcoin and Monero price volatility using orchestration pipelines for simultaneous performance analysis.</p>
-        <div class="project-links">
-          <a href="https://github.com/Valeria-Raele/crypto-sentiment-aws/blob/main/Bitcoin%20and%20Monero%20Price%20Analysis%20with%20Google%20Sentiment.pdf" target="_blank" rel="noopener noreferrer">View Project ↗</a>
-        </div>
-      </article>
-
-    </div>
-
-  </section>
-
-  <section class="about" id="about">
-    <div class="section-title"><h2>About</h2></div>
-    <p>My work focuses on financial and investment products, spanning investment funds and life investment solutions, connecting domain expertise with end-to-end product management, digital innovation and applied data science. My independent projects explore quantitative finance and agentic AI.</p>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <span>© <span id="year">2026</span> Valeria Raele</span>
-    <span>Portfolio hosted on GitHub Pages · <a href="https://github.com/Valeria-Raele" target="_blank" rel="noopener noreferrer">GitHub</a></span>
-  </div>
-</footer>
-
-<script>
-document.getElementById('year').textContent = new Date().getFullYear();
-</script>
-</body>
-</html>
+          <a href="https://databricks-prod-cloudfront
